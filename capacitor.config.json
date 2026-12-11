@@ -1,0 +1,8 @@
+{
+  "appId": "com.umutbagir333.kiraf",
+  "appName": "Kıraf: Blok Dünyası",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
