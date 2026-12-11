@@ -1,0 +1,59 @@
+name: Package Kıraf
+
+on:
+  push:
+    branches: [main, play-store-ready]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android platform
+        run: sdkmanager "platforms;android-37"
+
+      - name: Install JavaScript dependencies
+        run: npm ci
+
+      - name: Build and sync Android project
+        run: npm run android:sync
+
+      - name: Bundle itch.io browser game
+        run: cd dist && zip -qr ../kiraf-itch-html5.zip .
+
+      - name: Build installable Android test APK
+        working-directory: android
+        run: ./gradlew --no-daemon assembleDebug
+
+      - name: Upload browser game and Android test build
+        uses: actions/upload-artifact@v4
+        with:
+          name: kiraf-distribution-preview
+          path: |
+            kiraf-itch-html5.zip
+            android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 14

@@ -12,6 +12,8 @@ Kıraf, özgün görsellerle hazırlanmış, Türkçe arayüzlü ve çevrimdış
 
 Android projesi Capacitor ile paketlenir. Android Studio'da açılan proje üzerinden imzalı bir Android App Bundle (AAB) üretilebilir. Yayınlama anahtarı uygulama sahibinin kontrolünde tutulmalıdır; bu depoya veya uygulama paketine eklenmemelidir.
 
+GitHub Actions, `main` veya `play-store-ready` dalına gönderimden sonra tarayıcı oyunu ZIP'i ve Android deneme APK'sı oluşturur. ZIP itch.io'nun HTML5 oyun biçimi içindir; APK test amaçlı Android hata ayıklama imzası kullanır, mağaza yayını için gereken özel yayın imzası değildir. Derlemeler Actions çalışma sonuçlarında 14 gün tutulur.
+
 ## Gizlilik
 
 Uygulama verileri cihazda yerel olarak saklanır; oyun verisi sunucuya gönderilmez. [Gizlilik politikası](public/privacy-policy.html).
