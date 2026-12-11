@@ -1,2 +1,2 @@
 # k-raf
-Ben 10 yaşındaki bir çocuğum yapay zeka ile birlikte okulda bir Minecraft benzeri bir oyun yaptım
+Ben 10 yaşındaki bir çocuğum yapay zeka ile birlikte bir Minecraft benzeri bir oyun yaptım
