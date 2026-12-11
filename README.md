@@ -21,3 +21,11 @@ Uygulama verileri cihazda yerel olarak saklanır; oyun verisi sunucuya gönderil
 ## Mağaza öncesi yayın bilgileri
 
 Uygulama kimliği `com.umutbagir333.kiraf` olarak belirlenmiştir. Google Play'de herkese açık yayın için mağaza sahibi ayrıca uygulama imzalama ve yayın bilgilerini, içerik derecelendirmesini, hedef kitle beyanını, ekran görüntülerini ve gizlilik politikası URL'sini tamamlamalıdır. Uygulama kimliği ilk yayın sonrasında değiştirilemez.
+
+## Alternatif dağıtım
+
+- **itch.io web oyunu:** Actions tarafından oluşturulan `kiraf-itch-html5.zip`, tarayıcıda çalışan sürümdür; mağazaya özgü Android imzası gerekmez.
+- **Android APK:** Actions ayrıca deneme amaçlı bir APK üretir. Bu APK hata ayıklama anahtarıyla imzalanır; herkese açık mağaza yayını için kullanılacak özel imza anahtarı değildir.
+- **Başka Android mağazaları:** Samsung Galaxy Store gibi mağazalar ayrı yayıncı hesabı, mağaza incelemesi ve yayın için özel imza gerektirir. Aynı Android projesi temel alınabilir; ancak burada herhangi bir mağazaya yükleme yapılmadı.
+
+Yayıncı hesabı ve özel uygulama imza anahtarı uygulama sahibinin kontrolünde kalmalıdır. On yaşındaki geliştirici için hesap ve yayın sürecini bir veli veya yasal vasi yönetmelidir.
