@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no" />
+    <meta name="theme-color" content="#79c9e8" />
+    <meta name="description" content="Kıraf ile kendi blok dünyanı kur. İnternetsiz oyna, keşfet ve kaydet." />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>Kıraf: Blok Dünyası</title>
+  </head>
+  <body>
+    <main id="game">
+      <canvas id="game-canvas" aria-label="Kıraf blok dünyası oyun alanı"></canvas>
+      <div id="crosshair" aria-hidden="true"></div>
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark" aria-hidden="true">K</span><span>Kıraf</span></div>
+        <div class="top-actions">
+          <span id="position" class="position" aria-live="polite">X 0 · Y 0 · Z 0</span>
+          <button id="save-button" class="icon-button" aria-label="Dünyayı kaydet" title="Kaydet">Kaydet</button>
+          <button id="pause-button" class="icon-button" aria-label="Oyunu duraklat">Duraklat</button>
+        </div>
+      </header>
+      <div id="toast" role="status" aria-live="polite"></div>
+      <div class="reticle-label" aria-hidden="true">Bakışını sürükle</div>
+      <nav id="hotbar" aria-label="Blok seçimi"></nav>
+      <section id="touch-controls" aria-label="Oyun kontrolleri">
+        <div class="movement-pad" aria-label="Hareket">
+          <button class="control-button move-up" data-move="forward" aria-label="İleri">▲</button>
+          <button class="control-button move-left" data-move="left" aria-label="Sola">◀</button>
+          <button class="control-button move-down" data-move="back" aria-label="Geri">▼</button>
+          <button class="control-button move-right" data-move="right" aria-label="Sağa">▶</button>
+        </div>
+        <div class="action-controls">
+          <button id="jump-button" class="control-button jump-button">Zıpla</button>
+          <div class="action-row">
+            <button id="break-button" class="control-button break-button">Kır</button>
+            <button id="place-button" class="control-button place-button">Koy</button>
+          </div>
+        </div>
+      </section>
+      <section id="welcome" class="overlay">
+        <div class="dialog">
+          <div class="welcome-icon" aria-hidden="true">▦</div>
+          <p class="eyebrow">KENDİ DÜNYANI KUR</p>
+          <h1>Kıraf</h1>
+          <p class="intro">Bloklarla özgürce inşa et. Dünyan bu cihazda saklanır ve internet bağlantısı gerekmez.</p>
+          <div class="instructions">
+            <p><span>Hareket</span><span>Yön tuşları veya WASD</span></p>
+            <p><span>Bakış</span><span>Ekranda sürükle</span></p>
+            <p><span>Blok ekle / kaldır</span><span>Koy ve Kır düğmeleri</span></p>
+            <p><span>Blok seç</span><span>Alttaki araç çubuğu</span></p>
+          </div>
+          <button id="start-button" class="primary-button">Dünyaya gir</button>
+        </div>
+      </section>
+      <section id="pause-overlay" class="overlay hidden">
+        <div class="dialog">
+          <p class="eyebrow">MOLA</p>
+          <h2>Oyun duraklatıldı</h2>
+          <p class="intro">Dünyan otomatik olarak bu cihazda saklanır.</p>
+          <button id="resume-button" class="primary-button">Oyuna dön</button>
+          <button id="new-world-button" class="secondary-button">Yeni dünya oluştur</button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

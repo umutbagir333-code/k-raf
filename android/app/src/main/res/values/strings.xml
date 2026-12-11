@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kıraf: Blok Dünyası</string>
+    <string name="title_activity_main">Kıraf: Blok Dünyası</string>
+    <string name="package_name">com.umutbagir333.kiraf</string>
+    <string name="custom_url_scheme">com.umutbagir333.kiraf</string>
+</resources>
