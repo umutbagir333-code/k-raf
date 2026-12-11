@@ -24,6 +24,7 @@ Uygulama kimliği `com.umutbagir333.kiraf` olarak belirlenmiştir. Google Play'd
 
 ## Alternatif dağıtım
 
+- **Ücretsiz web oyunu:** GitHub Pages iş akışı, web oyununu halka açık bir bağlantı olarak yayınlamayı dener. GitHub deposunda Pages yayını etkin değilse bu adım depo yöneticisi onayı gerektirir.
 - **itch.io web oyunu:** Actions tarafından oluşturulan `kiraf-itch-html5.zip`, tarayıcıda çalışan sürümdür; mağazaya özgü Android imzası gerekmez.
 - **Android APK:** Actions ayrıca deneme amaçlı bir APK üretir. Bu APK hata ayıklama anahtarıyla imzalanır; herkese açık mağaza yayını için kullanılacak özel imza anahtarı değildir.
 - **Başka Android mağazaları:** Samsung Galaxy Store gibi mağazalar ayrı yayıncı hesabı, mağaza incelemesi ve yayın için özel imza gerektirir. Aynı Android projesi temel alınabilir; ancak burada herhangi bir mağazaya yükleme yapılmadı.

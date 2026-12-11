@@ -3,11 +3,12 @@
   "short_name": "Kıraf",
   "description": "Çevrimdışı blok dünyası kurma oyunu",
   "lang": "tr",
-  "start_url": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#79c9e8",
   "theme_color": "#79c9e8",
   "icons": [
-    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
   ]
 }
