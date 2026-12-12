@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#72bde8" />
+    <meta name="description" content="Kıraf'ta blokları keşfet, kır ve kendi dünyanı kur." />
+    <title>Kıraf - Blok Dünyası</title>
+  </head>
+  <body>
+    <main id="game">
+      <div id="scene"></div>
+      <div id="hud">
+        <div class="topline">
+          <div class="brand"><span class="brand-cube">K</span><span>Kıraf</span></div>
+          <div id="coords">X: 0 · Y: 0 · Z: 0</div>
+          <button id="save-button" class="icon-button" aria-label="Dünyayı kaydet" title="Dünyayı kaydet">💾</button>
+          <button id="pause-button" class="icon-button" aria-label="Menüyü aç" title="Menüyü aç">Ⅱ</button>
+        </div>
+        <div id="crosshair" aria-hidden="true"><i></i><b></b></div>
+        <div id="toast" role="status"></div>
+        <div id="hotbar" aria-label="Blok seç"></div>
+        <div id="touch-controls">
+          <div class="dpad">
+            <span></span><button data-key="KeyW" aria-label="İleri">▲</button><span></span>
+            <button data-key="KeyA" aria-label="Sola">◀</button><button data-key="KeyS" aria-label="Geri">▼</button><button data-key="KeyD" aria-label="Sağa">▶</button>
+          </div>
+          <div class="actions">
+            <button id="mine-button" class="action mine">KIR</button>
+            <button id="place-button" class="action place">KOY</button>
+            <button id="jump-button" class="action jump">ZIPLA</button>
+          </div>
+        </div>
+        <div id="menu" class="screen">
+          <section class="card">
+            <div class="logo-cube">K</div>
+            <p class="eyebrow">KÜÇÜK BİR BLOK DÜNYASI</p>
+            <h1>Kıraf</h1>
+            <p class="intro">Dünyanı keşfet, blokları kır ve aklına geleni inşa et.</p>
+            <div class="howto">
+              <span><b>Bilgisayar</b> WASD hareket · Fare ile bak · Sol tık kır · Sağ tık koy</span>
+              <span><b>Telefon</b> Ekrandaki yön tuşları · Ekranı sürükle · KIR / KOY</span>
+            </div>
+            <button id="play-button" class="primary-button">DÜNYAYA GİR</button>
+            <button id="new-world-button" class="text-button">Yeni dünya oluştur</button>
+            <p class="save-note">İlerlemen bu cihazda otomatik kaydedilir.</p>
+          </section>
+        </div>
+        <div id="pause-menu" class="screen hidden">
+          <section class="card compact">
+            <p class="eyebrow">MOLA</p>
+            <h2>Oyuna ara verdin</h2>
+            <button id="resume-button" class="primary-button">DEVAM ET</button>
+            <button id="save-menu-button" class="secondary-button">DÜNYAYI KAYDET</button>
+            <button id="home-button" class="text-button">Ana menü</button>
+          </section>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
